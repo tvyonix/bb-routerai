@@ -1,0 +1,25 @@
+{
+  "name": "bb-plugin-routerai",
+  "version": "0.1.0",
+  "type": "module",
+  "keywords": [
+    "bb-plugin"
+  ],
+  "engines": {
+    "bb": ">=0.52",
+    "bbPluginSdk": ">=0.6.255"
+  },
+  "bb": {
+    "name": "RouterAI",
+    "description": "Routes BB's Claude Code provider through RouterAI (routerai.ru): one API key, pay-as-you-go in rubles. When enabled, Claude Code threads get ANTHROPIC_BASE_URL and the stored key.",
+    "branding": {
+      "icon": "Shuffle"
+    },
+    "server": "./server.ts"
+  },
+  "devDependencies": {
+    "@get-bb/plugin-sdk": "0.6.255",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
