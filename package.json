@@ -24,5 +24,13 @@
   },
   "dependencies": {
     "zod": "^4.6.5"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tvyonix/bb-routerai.git"
+  },
+  "bbMarketplace": {
+    "category": "agents-and-providers"
   }
 }
